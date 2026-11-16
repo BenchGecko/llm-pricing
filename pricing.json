@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-11-09",
+  "last_updated": "2026-11-16",
   "source": "OpenRouter API via BenchGecko",
-  "models_count": 461,
+  "models_count": 469,
   "url": "https://benchgecko.ai",
   "models": [
     {
       "id": "~anthropic/claude-fable-latest",
       "name": "Anthropic: Claude Fable Latest",
       "provider": "~anthropic",
-      "input_per_million": 10,
-      "output_per_million": 50,
+      "input_per_million": 8,
+      "output_per_million": 40,
       "context_window": 1000000,
       "max_output": 128000,
       "is_free": false,
@@ -72,7 +72,7 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "provider": "~deepseek",
-      "input_per_million": 0.01,
+      "input_per_million": 0.04,
       "output_per_million": 0.5,
       "context_window": 1048576,
       "max_output": 943718,
@@ -115,10 +115,10 @@
       "id": "~google/gemini-flash-latest",
       "name": "Google: Gemini Flash Latest",
       "provider": "~google",
-      "input_per_million": 0.75,
-      "output_per_million": 3.75,
+      "input_per_million": 1.5,
+      "output_per_million": 7.5,
       "context_window": 1048576,
-      "max_output": 65536,
+      "max_output": 943718,
       "is_free": false,
       "modalities": [
         "text",
@@ -152,7 +152,7 @@
       "name": "MoonshotAI: Kimi Latest",
       "provider": "~moonshotai",
       "input_per_million": 0.18,
-      "output_per_million": 10.15,
+      "output_per_million": 11.01,
       "context_window": 1048576,
       "max_output": 943718,
       "is_free": false,
@@ -278,7 +278,7 @@
       "id": "~z-ai/glm-flash-latest",
       "name": "Z.ai: GLM Flash Latest",
       "provider": "~z ai",
-      "input_per_million": 0.03,
+      "input_per_million": 0.04,
       "output_per_million": 0.08,
       "context_window": 1048576,
       "max_output": 131072,
@@ -532,6 +532,38 @@
       "provider": "Anthropic",
       "input_per_million": 5,
       "output_per_million": 25,
+      "context_window": 1000000,
+      "max_output": 128000,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image",
+        "file->text"
+      ],
+      "type": "chat"
+    },
+    {
+      "id": "anthropic/claude-fable-5.2",
+      "name": "Anthropic: Claude Fable 5.2",
+      "provider": "Anthropic",
+      "input_per_million": 8,
+      "output_per_million": 40,
+      "context_window": 1000000,
+      "max_output": 128000,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image",
+        "file->text"
+      ],
+      "type": "chat"
+    },
+    {
+      "id": "anthropic/claude-fable-5.2:batch",
+      "name": "Anthropic: Claude Fable 5.2 (batch)",
+      "provider": "Anthropic",
+      "input_per_million": 4,
+      "output_per_million": 20,
       "context_window": 1000000,
       "max_output": 128000,
       "is_free": false,
@@ -959,6 +991,34 @@
       "type": "chat"
     },
     {
+      "id": "baidu/ernie-5.5-flash-preview:free",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "provider": "Baidu",
+      "input_per_million": 0,
+      "output_per_million": 0,
+      "context_window": 1024000,
+      "max_output": 921600,
+      "is_free": true,
+      "modalities": [
+        "text->text"
+      ],
+      "type": "chat"
+    },
+    {
+      "id": "baidu/ernie-light-dt-1.0-intl",
+      "name": "Baidu: ERNIE-Light-DT-1.0",
+      "provider": "Baidu",
+      "input_per_million": 1.13,
+      "output_per_million": 3.94,
+      "context_window": 1024000,
+      "max_output": 131072,
+      "is_free": false,
+      "modalities": [
+        "text->text"
+      ],
+      "type": "chat"
+    },
+    {
       "id": "bytedance/ui-tars-1.5-7b",
       "name": "ByteDance: UI-TARS 7B ",
       "provider": "Bytedance",
@@ -974,38 +1034,6 @@
       "type": "chat"
     },
     {
-      "id": "bytedance-seed/seed-1.6",
-      "name": "ByteDance Seed: Seed 1.6",
-      "provider": "Bytedance seed",
-      "input_per_million": 0.25,
-      "output_per_million": 2,
-      "context_window": 262144,
-      "max_output": 32768,
-      "is_free": false,
-      "modalities": [
-        "text",
-        "image",
-        "video->text"
-      ],
-      "type": "chat"
-    },
-    {
-      "id": "bytedance-seed/seed-1.6-flash",
-      "name": "ByteDance Seed: Seed 1.6 Flash",
-      "provider": "Bytedance seed",
-      "input_per_million": 0.08,
-      "output_per_million": 0.3,
-      "context_window": 262144,
-      "max_output": 32768,
-      "is_free": false,
-      "modalities": [
-        "text",
-        "image",
-        "video->text"
-      ],
-      "type": "chat"
-    },
-    {
       "id": "bytedance-seed/seed-2-1-turbo",
       "name": "ByteDance Seed: Seed 2.1 Turbo",
       "provider": "Bytedance seed",
@@ -1013,22 +1041,6 @@
       "output_per_million": 2.5,
       "context_window": 262144,
       "max_output": 235929,
-      "is_free": false,
-      "modalities": [
-        "text",
-        "image",
-        "video->text"
-      ],
-      "type": "chat"
-    },
-    {
-      "id": "bytedance-seed/seed-2.0-code",
-      "name": "ByteDance Seed: Seed-2.0-Code",
-      "provider": "Bytedance seed",
-      "input_per_million": 0.5,
-      "output_per_million": 3,
-      "context_window": 262144,
-      "max_output": 131072,
       "is_free": false,
       "modalities": [
         "text",
@@ -1172,10 +1184,10 @@
       "id": "deepseek/deepseek-chat",
       "name": "DeepSeek: DeepSeek V3",
       "provider": "Deepseek",
-      "input_per_million": 0.32,
-      "output_per_million": 0.89,
+      "input_per_million": 0.26,
+      "output_per_million": 1.03,
       "context_window": 163840,
-      "max_output": 16384,
+      "max_output": 16000,
       "is_free": false,
       "modalities": [
         "text->text"
@@ -1259,7 +1271,7 @@
       "input_per_million": 0.09,
       "output_per_million": 0.18,
       "context_window": 1048576,
-      "max_output": 943717,
+      "max_output": 393216,
       "is_free": false,
       "modalities": [
         "text->text"
@@ -1270,10 +1282,10 @@
       "id": "deepseek/deepseek-v4-flash-0731",
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
       "provider": "Deepseek",
-      "input_per_million": 0.04,
-      "output_per_million": 0.3,
+      "input_per_million": 0.06,
+      "output_per_million": 0.18,
       "context_window": 1048576,
-      "max_output": 943718,
+      "max_output": 384000,
       "is_free": false,
       "modalities": [
         "text->text"
@@ -1313,10 +1325,10 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "provider": "Deepseek",
-      "input_per_million": 0.89,
-      "output_per_million": 1.79,
+      "input_per_million": 0.9,
+      "output_per_million": 1.5,
       "context_window": 1048576,
-      "max_output": 384000,
+      "max_output": 393216,
       "is_free": false,
       "modalities": [
         "text->text"
@@ -1341,10 +1353,10 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "provider": "Deepseek",
-      "input_per_million": 0.05,
-      "output_per_million": 0.57,
+      "input_per_million": 0.14,
+      "output_per_million": 0.42,
       "context_window": 1048576,
-      "max_output": 943718,
+      "max_output": 393216,
       "is_free": false,
       "modalities": [
         "text",
@@ -1356,10 +1368,10 @@
       "id": "deepseek/deepseek-v4.1-flash:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash (batch)",
       "provider": "Deepseek",
-      "input_per_million": 0.01,
-      "output_per_million": 0.2,
+      "input_per_million": 0.11,
+      "output_per_million": 0.34,
       "context_window": 1048576,
-      "max_output": 943718,
+      "max_output": 131072,
       "is_free": false,
       "modalities": [
         "text",
@@ -1371,10 +1383,10 @@
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "provider": "Deepseek",
-      "input_per_million": 0.01,
-      "output_per_million": 0.5,
+      "input_per_million": 0.15,
+      "output_per_million": 0.6,
       "context_window": 1048576,
-      "max_output": 943718,
+      "max_output": 393216,
       "is_free": false,
       "modalities": [
         "text",
@@ -1386,8 +1398,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
       "provider": "Deepseek",
-      "input_per_million": 0.01,
-      "output_per_million": 0.2,
+      "input_per_million": 0.04,
+      "output_per_million": 0.31,
       "context_window": 1048576,
       "max_output": 943718,
       "is_free": false,
@@ -1889,6 +1901,78 @@
       "type": "chat"
     },
     {
+      "id": "google/gemini-4-carbon",
+      "name": "Google: Gemini 4 Carbon",
+      "provider": "Google",
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "context_window": 1048576,
+      "max_output": 943718,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image",
+        "file",
+        "audio",
+        "video->text"
+      ],
+      "type": "chat"
+    },
+    {
+      "id": "google/gemini-4-carbon:batch",
+      "name": "Google: Gemini 4 Carbon (batch)",
+      "provider": "Google",
+      "input_per_million": 1,
+      "output_per_million": 5,
+      "context_window": 1048576,
+      "max_output": 943718,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image",
+        "file",
+        "audio",
+        "video->text"
+      ],
+      "type": "chat"
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "name": "Google: Gemini 4 Hydrogen",
+      "provider": "Google",
+      "input_per_million": 1.5,
+      "output_per_million": 7.5,
+      "context_window": 1048576,
+      "max_output": 943718,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image",
+        "file",
+        "audio",
+        "video->text"
+      ],
+      "type": "chat"
+    },
+    {
+      "id": "google/gemini-4-hydrogen:batch",
+      "name": "Google: Gemini 4 Hydrogen (batch)",
+      "provider": "Google",
+      "input_per_million": 0.75,
+      "output_per_million": 3.75,
+      "context_window": 1048576,
+      "max_output": 943718,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image",
+        "file",
+        "audio",
+        "video->text"
+      ],
+      "type": "chat"
+    },
+    {
       "id": "google/gemini-omni-1.1-flash",
       "name": "Google: Gemini Omni 1.1 Flash",
       "provider": "Google",
@@ -1956,7 +2040,7 @@
       "name": "Google: Gemma 3 27B",
       "provider": "Google",
       "input_per_million": 0.08,
-      "output_per_million": 0.45,
+      "output_per_million": 0.35,
       "context_window": 131072,
       "max_output": 117964,
       "is_free": false,
@@ -2208,7 +2292,7 @@
       "name": "IBM: Granite 4.2 8B",
       "provider": "Ibm granite",
       "input_per_million": 0.06,
-      "output_per_million": 0.25,
+      "output_per_million": 0.15,
       "context_window": 131072,
       "max_output": 117964,
       "is_free": false,
@@ -2276,6 +2360,21 @@
       "type": "chat"
     },
     {
+      "id": "inclusionai/ling-3.2-flash:free",
+      "name": "inclusionAI: Ling 3.2 Flash (free)",
+      "provider": "Inclusionai",
+      "input_per_million": 0,
+      "output_per_million": 0,
+      "context_window": 1048576,
+      "max_output": 262144,
+      "is_free": true,
+      "modalities": [
+        "text",
+        "image->text"
+      ],
+      "type": "chat"
+    },
+    {
       "id": "inference-net/schematron-v2-small",
       "name": "Inference.net: Schematron V2 Small",
       "provider": "Inference net",
@@ -2304,28 +2403,14 @@
       "type": "chat"
     },
     {
-      "id": "liquid/lfm-2.5-2.6b",
-      "name": "LiquidAI: LFM2.5-2.6B",
-      "provider": "Liquid",
-      "input_per_million": 0.35,
-      "output_per_million": 0.5,
-      "context_window": 128000,
-      "max_output": 8192,
+      "id": "kt/midm-k-3.0-pro",
+      "name": "KT: Mi:dm K 3.0 Pro",
+      "provider": "Kt",
+      "input_per_million": 0.2,
+      "output_per_million": 0.8,
+      "context_window": 261795,
+      "max_output": 235615,
       "is_free": false,
-      "modalities": [
-        "text->text"
-      ],
-      "type": "chat"
-    },
-    {
-      "id": "liquid/lfm-2.5-2.6b:free",
-      "name": "LiquidAI: LFM2.5-2.6B (free)",
-      "provider": "Liquid",
-      "input_per_million": 0,
-      "output_per_million": 0,
-      "context_window": 65536,
-      "max_output": 8192,
-      "is_free": true,
       "modalities": [
         "text->text"
       ],
@@ -2377,8 +2462,8 @@
       "id": "mancer/weaver",
       "name": "Mancer: Weaver (alpha)",
       "provider": "Mancer",
-      "input_per_million": 0.4,
-      "output_per_million": 0.75,
+      "input_per_million": 0.3,
+      "output_per_million": 0.5,
       "context_window": 8000,
       "max_output": 6000,
       "is_free": false,
@@ -2398,6 +2483,24 @@
       "is_free": false,
       "modalities": [
         "text->text"
+      ],
+      "type": "chat"
+    },
+    {
+      "id": "meta/muse-ember",
+      "name": "Meta: Muse Ember",
+      "provider": "Meta",
+      "input_per_million": 0.1,
+      "output_per_million": 0.5,
+      "context_window": 1048576,
+      "max_output": 943718,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image",
+        "file",
+        "audio",
+        "video->text"
       ],
       "type": "chat"
     },
@@ -2523,7 +2626,7 @@
       "input_per_million": 1.25,
       "output_per_million": 4.25,
       "context_window": 1048576,
-      "max_output": 131072,
+      "max_output": 943718,
       "is_free": false,
       "modalities": [
         "text",
@@ -2599,9 +2702,9 @@
       "name": "Meta: Llama 3.2 3B Instruct",
       "provider": "Meta llama",
       "input_per_million": 0.05,
-      "output_per_million": 0.33,
+      "output_per_million": 0.34,
       "context_window": 131072,
-      "max_output": 117964,
+      "max_output": 72000,
       "is_free": false,
       "modalities": [
         "text->text"
@@ -2612,10 +2715,10 @@
       "id": "meta-llama/llama-3.3-70b-instruct",
       "name": "Meta: Llama 3.3 70B Instruct",
       "provider": "Meta llama",
-      "input_per_million": 0.59,
-      "output_per_million": 0.79,
+      "input_per_million": 0.71,
+      "output_per_million": 0.71,
       "context_window": 131072,
-      "max_output": 32768,
+      "max_output": 115200,
       "is_free": false,
       "modalities": [
         "text->text"
@@ -2687,8 +2790,8 @@
       "provider": "Minimax",
       "input_per_million": 0.3,
       "output_per_million": 1.2,
-      "context_window": 200000,
-      "max_output": 58982,
+      "context_window": 198000,
+      "max_output": 176947,
       "is_free": false,
       "modalities": [
         "text->text"
@@ -3152,10 +3255,10 @@
       "id": "moonshotai/kimi-k2.5",
       "name": "MoonshotAI: Kimi K2.5",
       "provider": "Moonshotai",
-      "input_per_million": 0.53,
-      "output_per_million": 3.33,
+      "input_per_million": 0.5,
+      "output_per_million": 2.5,
       "context_window": 262144,
-      "max_output": 65536,
+      "max_output": 235929,
       "is_free": false,
       "modalities": [
         "text",
@@ -3182,7 +3285,7 @@
       "id": "moonshotai/kimi-k2.7-code",
       "name": "MoonshotAI: Kimi K2.7 Code",
       "provider": "Moonshotai",
-      "input_per_million": 0.6,
+      "input_per_million": 0.71,
       "output_per_million": 3.5,
       "context_window": 262144,
       "max_output": 235929,
@@ -3213,10 +3316,10 @@
       "id": "moonshotai/kimi-k3:batch",
       "name": "MoonshotAI: Kimi K3 (batch)",
       "provider": "Moonshotai",
-      "input_per_million": 0.88,
-      "output_per_million": 6,
+      "input_per_million": 2.28,
+      "output_per_million": 11.4,
       "context_window": 1048576,
-      "max_output": 943718,
+      "max_output": 16384,
       "is_free": false,
       "modalities": [
         "text",
@@ -3229,8 +3332,24 @@
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "provider": "Moonshotai",
-      "input_per_million": 2,
-      "output_per_million": 10,
+      "input_per_million": 0.24,
+      "output_per_million": 8.4,
+      "context_window": 1048576,
+      "max_output": 943718,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image",
+        "video->text"
+      ],
+      "type": "chat"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:batch",
+      "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
+      "provider": "Moonshotai",
+      "input_per_million": 0.7,
+      "output_per_million": 6,
       "context_window": 1048576,
       "max_output": 943718,
       "is_free": false,
@@ -3298,6 +3417,20 @@
       "type": "chat"
     },
     {
+      "id": "motif-technologies/motif-3",
+      "name": "Motif Technologies: Motif 3",
+      "provider": "Motif technologies",
+      "input_per_million": 0.3,
+      "output_per_million": 1.2,
+      "context_window": 262144,
+      "max_output": 235929,
+      "is_free": false,
+      "modalities": [
+        "text->text"
+      ],
+      "type": "chat"
+    },
+    {
       "id": "nex-agi/nex-n2.5-mini",
       "name": "Nex AGI: Nex-N2.5-Mini",
       "provider": "Nex agi",
@@ -3318,6 +3451,21 @@
       "provider": "Nex agi",
       "input_per_million": 0.08,
       "output_per_million": 0.25,
+      "context_window": 262144,
+      "max_output": 235929,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image->text"
+      ],
+      "type": "chat"
+    },
+    {
+      "id": "nex-agi/nex-n2.6",
+      "name": "Nex AGI: Nex-N2.6",
+      "provider": "Nex agi",
+      "input_per_million": 0.12,
+      "output_per_million": 0.4,
       "context_window": 262144,
       "max_output": 235929,
       "is_free": false,
@@ -3378,7 +3526,7 @@
       "provider": "Nvidia",
       "input_per_million": 0.08,
       "output_per_million": 0.4,
-      "context_window": 1048576,
+      "context_window": 262144,
       "max_output": 16384,
       "is_free": false,
       "modalities": [
@@ -3464,7 +3612,7 @@
       "input_per_million": 0.15,
       "output_per_million": 0.5,
       "context_window": 1048576,
-      "max_output": 943718,
+      "max_output": 235929,
       "is_free": false,
       "modalities": [
         "text",
@@ -4935,10 +5083,10 @@
       "id": "openai/gpt-oss-20b",
       "name": "OpenAI: gpt-oss-20b",
       "provider": "Openai",
-      "input_per_million": 0.03,
-      "output_per_million": 0.13,
+      "input_per_million": 0.08,
+      "output_per_million": 0.3,
       "context_window": 131072,
-      "max_output": 117964,
+      "max_output": 65536,
       "is_free": false,
       "modalities": [
         "text->text"
@@ -5059,7 +5207,7 @@
       "input_per_million": -1000000,
       "output_per_million": -1000000,
       "context_window": 2000000,
-      "max_output": 65536,
+      "max_output": 64000,
       "is_free": false,
       "modalities": [
         "text",
@@ -5097,7 +5245,7 @@
       "input_per_million": -1000000,
       "output_per_million": -1000000,
       "context_window": 2000000,
-      "max_output": 65536,
+      "max_output": 64000,
       "is_free": false,
       "modalities": [
         "text",
@@ -5170,11 +5318,26 @@
       "id": "particle-ai/particle-1",
       "name": "Particle AI: Particle-1",
       "provider": "Particle ai",
-      "input_per_million": 0.05,
+      "input_per_million": 0.06,
       "output_per_million": 0.5,
       "context_window": 1048576,
       "max_output": 131072,
       "is_free": false,
+      "modalities": [
+        "text",
+        "image->text"
+      ],
+      "type": "chat"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "Particle ai",
+      "input_per_million": 0,
+      "output_per_million": 0,
+      "context_window": 1048576,
+      "max_output": 131072,
+      "is_free": true,
       "modalities": [
         "text",
         "image->text"
@@ -5326,20 +5489,6 @@
       "output_per_million": 0.78,
       "context_window": 1000000,
       "max_output": 32768,
-      "is_free": false,
-      "modalities": [
-        "text->text"
-      ],
-      "type": "chat"
-    },
-    {
-      "id": "qwen/qwen-2.5-7b-instruct",
-      "name": "Qwen: Qwen2.5 7B Instruct",
-      "provider": "Qwen",
-      "input_per_million": 0.1,
-      "output_per_million": 0.2,
-      "context_window": 32768,
-      "max_output": 29491,
       "is_free": false,
       "modalities": [
         "text->text"
@@ -5546,21 +5695,6 @@
       "type": "chat"
     },
     {
-      "id": "qwen/qwen3-vl-30b-a3b-thinking",
-      "name": "Qwen: Qwen3 VL 30B A3B Thinking",
-      "provider": "Qwen",
-      "input_per_million": 0.29,
-      "output_per_million": 1,
-      "context_window": 262144,
-      "max_output": 235929,
-      "is_free": false,
-      "modalities": [
-        "text",
-        "image->text"
-      ],
-      "type": "chat"
-    },
-    {
       "id": "qwen/qwen3-vl-8b-instruct",
       "name": "Qwen: Qwen3 VL 8B Instruct",
       "provider": "Qwen",
@@ -5579,10 +5713,10 @@
       "id": "qwen/qwen3.5-397b-a17b",
       "name": "Qwen: Qwen3.5 397B A17B",
       "provider": "Qwen",
-      "input_per_million": 0.6,
-      "output_per_million": 3.6,
+      "input_per_million": 0.45,
+      "output_per_million": 3,
       "context_window": 262144,
-      "max_output": 64000,
+      "max_output": 81920,
       "is_free": false,
       "modalities": [
         "text",
@@ -5675,10 +5809,10 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "provider": "Qwen",
-      "input_per_million": 0.17,
-      "output_per_million": 0.25,
+      "input_per_million": 0.07,
+      "output_per_million": 0.1,
       "context_window": 262144,
-      "max_output": 235929,
+      "max_output": 40960,
       "is_free": false,
       "modalities": [
         "text",
@@ -5955,6 +6089,22 @@
       "type": "chat"
     },
     {
+      "id": "qwen/qwen4-max",
+      "name": "Qwen: Qwen4 Max",
+      "provider": "Qwen",
+      "input_per_million": 1.5,
+      "output_per_million": 4.5,
+      "context_window": 1000000,
+      "max_output": 131072,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image",
+        "video->text"
+      ],
+      "type": "chat"
+    },
+    {
       "id": "qwen/qwen-2.5-72b-instruct",
       "name": "Qwen2.5 72B Instruct",
       "provider": "Qwen",
@@ -6072,8 +6222,8 @@
       "id": "ricursiveai/ripple-65b-preview",
       "name": "Ricursive: Ripple 65B Preview",
       "provider": "Ricursiveai",
-      "input_per_million": 0.2,
-      "output_per_million": 0.6,
+      "input_per_million": 0.1,
+      "output_per_million": 0.3,
       "context_window": 1048576,
       "max_output": 131072,
       "is_free": false,
@@ -6206,38 +6356,6 @@
       "type": "chat"
     },
     {
-      "id": "stealth/crouton-alpha",
-      "name": "Crouton Alpha",
-      "provider": "Stealth",
-      "input_per_million": 0,
-      "output_per_million": 0,
-      "context_window": 1048576,
-      "max_output": 943718,
-      "is_free": true,
-      "modalities": [
-        "text",
-        "image",
-        "file",
-        "audio",
-        "video->text"
-      ],
-      "type": "chat"
-    },
-    {
-      "id": "stepfun/step-3.5-flash",
-      "name": "StepFun: Step 3.5 Flash",
-      "provider": "Stepfun",
-      "input_per_million": 0.1,
-      "output_per_million": 0.3,
-      "context_window": 262144,
-      "max_output": 65536,
-      "is_free": false,
-      "modalities": [
-        "text->text"
-      ],
-      "type": "chat"
-    },
-    {
       "id": "stepfun/step-3.7-flash",
       "name": "StepFun: Step 3.7 Flash",
       "provider": "Stepfun",
@@ -6259,27 +6377,13 @@
       "provider": "Stepfun",
       "input_per_million": 1,
       "output_per_million": 2.7,
-      "context_window": 1048576,
+      "context_window": 1000000,
       "max_output": 64000,
       "is_free": false,
       "modalities": [
         "text",
         "image",
         "video->text"
-      ],
-      "type": "chat"
-    },
-    {
-      "id": "tencent/hunyuan-a13b-instruct",
-      "name": "Tencent: Hunyuan A13B Instruct",
-      "provider": "Tencent",
-      "input_per_million": 0.14,
-      "output_per_million": 0.57,
-      "context_window": 131072,
-      "max_output": 117964,
-      "is_free": false,
-      "modalities": [
-        "text->text"
       ],
       "type": "chat"
     },
@@ -6369,6 +6473,21 @@
       "type": "chat"
     },
     {
+      "id": "tencent/hy4-flash",
+      "name": "Tencent: Hy4 flash",
+      "provider": "Tencent",
+      "input_per_million": 0.04,
+      "output_per_million": 0.14,
+      "context_window": 1048576,
+      "max_output": 65536,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image->text"
+      ],
+      "type": "chat"
+    },
+    {
       "id": "tencent/hy4-preview",
       "name": "Tencent: Hy4 preview",
       "provider": "Tencent",
@@ -6441,6 +6560,36 @@
       "type": "chat"
     },
     {
+      "id": "thinkingmachines/inkling-2-small",
+      "name": "Thinking Machines: Inkling 2 Small",
+      "provider": "Thinkingmachines",
+      "input_per_million": 0.3,
+      "output_per_million": 1,
+      "context_window": 1048576,
+      "max_output": 943718,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image->text"
+      ],
+      "type": "chat"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small:free",
+      "name": "Thinking Machines: Inkling 2 Small (free)",
+      "provider": "Thinkingmachines",
+      "input_per_million": 0,
+      "output_per_million": 0,
+      "context_window": 1048576,
+      "max_output": 131072,
+      "is_free": true,
+      "modalities": [
+        "text",
+        "image->text"
+      ],
+      "type": "chat"
+    },
+    {
       "id": "thinkingmachines/inkling-small",
       "name": "Thinking Machines: Inkling Small",
       "provider": "Thinkingmachines",
@@ -6479,7 +6628,7 @@
       "input_per_million": -1000000,
       "output_per_million": -1000000,
       "context_window": 1000000,
-      "max_output": 65536,
+      "max_output": 64000,
       "is_free": false,
       "modalities": [
         "text",
@@ -6493,6 +6642,21 @@
     {
       "id": "unbiased/pareto-26.10",
       "name": "Pareto 26.10",
+      "provider": "Unbiased",
+      "input_per_million": 0.8,
+      "output_per_million": 3.2,
+      "context_window": 1048576,
+      "max_output": 131072,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image->text"
+      ],
+      "type": "chat"
+    },
+    {
+      "id": "unbiased/pareto-26.10-preview",
+      "name": "Pareto 26.10 Preview",
       "provider": "Unbiased",
       "input_per_million": 0.8,
       "output_per_million": 3.2,
@@ -6524,8 +6688,8 @@
       "id": "undi95/remm-slerp-l2-13b",
       "name": "ReMM SLERP 13B",
       "provider": "Undi95",
-      "input_per_million": 0.35,
-      "output_per_million": 0.65,
+      "input_per_million": 0.3,
+      "output_per_million": 0.5,
       "context_window": 6144,
       "max_output": 5529,
       "is_free": false,
@@ -6757,10 +6921,10 @@
       "id": "xiaomi/mimo-v2.5-pro",
       "name": "Xiaomi: MiMo-V2.5-Pro",
       "provider": "Xiaomi",
-      "input_per_million": 0.48,
-      "output_per_million": 1.8,
-      "context_window": 1050000,
-      "max_output": 235929,
+      "input_per_million": 0.44,
+      "output_per_million": 0.87,
+      "context_window": 1024000,
+      "max_output": 131072,
       "is_free": false,
       "modalities": [
         "text->text"
@@ -6819,20 +6983,6 @@
       "type": "chat"
     },
     {
-      "id": "xingchen-agi/xing4.0-29b-a4b:free",
-      "name": "XingChen: Xing4.0 29B A4B (free)",
-      "provider": "Xingchen agi",
-      "input_per_million": 0,
-      "output_per_million": 0,
-      "context_window": 262144,
-      "max_output": 235929,
-      "is_free": true,
-      "modalities": [
-        "text->text"
-      ],
-      "type": "chat"
-    },
-    {
       "id": "z-ai/glm-4.5",
       "name": "Z.ai: GLM 4.5",
       "provider": "Z ai",
@@ -6850,8 +7000,8 @@
       "id": "z-ai/glm-4.5-air",
       "name": "Z.ai: GLM 4.5 Air",
       "provider": "Z ai",
-      "input_per_million": 0.2,
-      "output_per_million": 1.1,
+      "input_per_million": 0.13,
+      "output_per_million": 0.85,
       "context_window": 131072,
       "max_output": 98304,
       "is_free": false,
@@ -6909,8 +7059,8 @@
       "id": "z-ai/glm-4.7",
       "name": "Z.ai: GLM 4.7",
       "provider": "Z ai",
-      "input_per_million": 0.6,
-      "output_per_million": 2.2,
+      "input_per_million": 0.4,
+      "output_per_million": 1.75,
       "context_window": 204800,
       "max_output": 131072,
       "is_free": false,
@@ -6968,7 +7118,7 @@
       "input_per_million": 1.4,
       "output_per_million": 4.4,
       "context_window": 204800,
-      "max_output": 131072,
+      "max_output": 182476,
       "is_free": false,
       "modalities": [
         "text->text"
@@ -6981,20 +7131,6 @@
       "provider": "Z ai",
       "input_per_million": 0.01,
       "output_per_million": 6.8,
-      "context_window": 1048576,
-      "max_output": 943718,
-      "is_free": false,
-      "modalities": [
-        "text->text"
-      ],
-      "type": "chat"
-    },
-    {
-      "id": "z-ai/glm-5.2:batch",
-      "name": "Z.ai: GLM 5.2 (batch)",
-      "provider": "Z ai",
-      "input_per_million": 0.62,
-      "output_per_million": 1.27,
       "context_window": 1048576,
       "max_output": 943718,
       "is_free": false,
@@ -7035,7 +7171,7 @@
       "id": "z-ai/glm-5.3-flash",
       "name": "Z.ai: GLM 5.3 Flash",
       "provider": "Z ai",
-      "input_per_million": 0.03,
+      "input_per_million": 0.04,
       "output_per_million": 0.08,
       "context_window": 1048576,
       "max_output": 131072,
