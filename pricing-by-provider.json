@@ -634,7 +634,7 @@
       "output_per_million": 0.13,
       "seller": "Alibaba",
       "context_window": 1000000,
-      "max_output": 65536,
+      "max_output": 131072,
       "is_free": false,
       "modalities": [
         "text",
@@ -949,8 +949,8 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "provider": "Amazon",
-      "input_per_million": 0.5,
-      "output_per_million": 1.366,
+      "input_per_million": 0.485,
+      "output_per_million": 1.466,
       "seller": "Morph",
       "context_window": 1048576,
       "max_output": 131072,
@@ -2289,7 +2289,7 @@
       "output_per_million": 0.294,
       "seller": "DeepInfra",
       "context_window": 1048576,
-      "max_output": 393216,
+      "max_output": 943718,
       "is_free": false,
       "modalities": [
         "text",
@@ -2340,7 +2340,7 @@
       "output_per_million": 1.2,
       "seller": "DeepSeek",
       "context_window": 1048576,
-      "max_output": 262144,
+      "max_output": 943718,
       "is_free": false,
       "modalities": [
         "text",
@@ -2353,8 +2353,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "DeepSeek",
-      "input_per_million": 0.025,
-      "output_per_million": 0.15,
+      "input_per_million": 0.027,
+      "output_per_million": 0.159,
       "seller": "Morph",
       "context_window": 1048576,
       "max_output": 943718,
@@ -4090,7 +4090,7 @@
       "output_per_million": 4.25,
       "seller": "BaseTen",
       "context_window": 1048576,
-      "max_output": 943718,
+      "max_output": 262144,
       "is_free": false,
       "modalities": [
         "text",
@@ -4816,6 +4816,24 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/kimi-k3-1-pro-tee"
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "input_per_million": 0.3,
+      "output_per_million": 1.2,
+      "seller": "Moonshot AI",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "type": "chat",
+      "url": "https://benchgecko.ai/model/kimi-k3-2-flash"
     },
     {
       "id": "moonshotai/kimi-latest",

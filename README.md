@@ -3,7 +3,7 @@
 **What every AI model costs, in one JSON file. Updated every day.**
 
 ![Last Updated](https://img.shields.io/badge/last_updated-2026--12--25-brightgreen)
-![Models](https://img.shields.io/badge/models-477-blue)
+![Models](https://img.shields.io/badge/models-478-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 One price per model, and the file says who charges it: the maker of the model when it sells it, otherwise one named host that stays the same. The same prices are on [benchgecko.ai/pricing](https://benchgecko.ai/pricing).
