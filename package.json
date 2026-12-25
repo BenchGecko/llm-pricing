@@ -1,7 +1,7 @@
 {
   "name": "@benchgecko/llm-pricing",
-  "version": "1.0.0",
-  "description": "Up-to-date pricing for 300+ LLM APIs in a single JSON file. Updated weekly.",
+  "version": "1.1.0",
+  "description": "What every AI model costs, with the name of the seller, in one JSON file. Updated every day.",
   "main": "pricing.json",
   "repository": {
     "type": "git",
