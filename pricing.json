@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "source": "BenchGecko",
-  "models_count": 478,
+  "models_count": 481,
   "url": "https://benchgecko.ai/pricing",
   "models": [
     {
@@ -230,6 +230,22 @@
       "url": "https://benchgecko.ai/model/qwen3-30b-a3b-instruct-2507"
     },
     {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "name": "Qwen3 30B A3B Instruct 2507 (TEE)",
+      "provider": "Alibaba Qwen",
+      "input_per_million": 0.1,
+      "output_per_million": 0.32,
+      "seller": "Chutes",
+      "context_window": 262144,
+      "max_output": 65536,
+      "is_free": false,
+      "modalities": [
+        "text"
+      ],
+      "type": "chat",
+      "url": "https://benchgecko.ai/model/qwen3-30b-a3b-instruct-2507-tee"
+    },
+    {
       "id": "qwen/qwen3-32b",
       "name": "Qwen3 32B",
       "provider": "Alibaba Qwen",
@@ -310,6 +326,22 @@
       "url": "https://benchgecko.ai/model/qwen3-coder-next"
     },
     {
+      "id": "qwen/qwen3-coder-next:tee",
+      "name": "Qwen3 Coder Next (TEE)",
+      "provider": "Alibaba Qwen",
+      "input_per_million": 0.11,
+      "output_per_million": 0.8,
+      "seller": "Chutes",
+      "context_window": 262144,
+      "max_output": 65536,
+      "is_free": false,
+      "modalities": [
+        "text"
+      ],
+      "type": "chat",
+      "url": "https://benchgecko.ai/model/qwen3-coder-next-tee"
+    },
+    {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
       "name": "Qwen3 Next 80B A3B Instruct",
       "provider": "Alibaba Qwen",
@@ -384,7 +416,7 @@
       "output_per_million": 2.34,
       "seller": "Alibaba",
       "context_window": 262144,
-      "max_output": 81920,
+      "max_output": 235929,
       "is_free": false,
       "modalities": [
         "text",
@@ -4705,12 +4737,10 @@
       "output_per_million": 12,
       "seller": "Chutes",
       "context_window": 1048576,
-      "max_output": 65535,
+      "max_output": null,
       "is_free": false,
       "modalities": [
-        "text",
-        "image",
-        "video"
+        "text"
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/kimi-k3-tee"
@@ -4759,7 +4789,7 @@
       "output_per_million": 20,
       "seller": "Tinfoil",
       "context_window": 1048576,
-      "max_output": 943718,
+      "max_output": 65535,
       "is_free": false,
       "modalities": [
         "text",
@@ -7496,6 +7526,23 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/hy4-1-flash"
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "name": "Hy4.1 flash (TEE)",
+      "provider": "Tencent",
+      "input_per_million": 0.15,
+      "output_per_million": 0.6,
+      "seller": null,
+      "context_window": 1048576,
+      "max_output": 65536,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "type": "chat",
+      "url": "https://benchgecko.ai/model/hy4-1-flash-tee"
     },
     {
       "id": "thedrummer/cydonia-24b-v4.1",
