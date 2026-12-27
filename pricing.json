@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "source": "BenchGecko",
-  "models_count": 481,
+  "models_count": 485,
   "url": "https://benchgecko.ai/pricing",
   "models": [
     {
@@ -390,6 +390,23 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/qwen3-vl-30b-a3b-instruct"
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "name": "Qwen3 VL 30B A3B Instruct (TEE)",
+      "provider": "Alibaba Qwen",
+      "input_per_million": 0.17,
+      "output_per_million": 0.65,
+      "seller": "Chutes",
+      "context_window": 262144,
+      "max_output": 16384,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "type": "chat",
+      "url": "https://benchgecko.ai/model/qwen3-vl-30b-a3b-instruct-tee"
     },
     {
       "id": "qwen/qwen3-vl-8b-instruct",
@@ -997,8 +1014,8 @@
       "id": "amazon/ergo-1.0:tee",
       "name": "Amazon Ergo (TEE)",
       "provider": "Amazon",
-      "input_per_million": 0.85,
-      "output_per_million": 2.65,
+      "input_per_million": 1.6,
+      "output_per_million": 5.05,
       "seller": "Chutes",
       "context_window": 1048576,
       "max_output": 131072,
@@ -2155,6 +2172,22 @@
       "url": "https://benchgecko.ai/model/deepseek-v3-2"
     },
     {
+      "id": "deepseek/deepseek-v3.2:tee",
+      "name": "DeepSeek V3.2 (TEE)",
+      "provider": "DeepSeek",
+      "input_per_million": 1.42,
+      "output_per_million": 4.7,
+      "seller": "Chutes",
+      "context_window": 163840,
+      "max_output": 65536,
+      "is_free": false,
+      "modalities": [
+        "text"
+      ],
+      "type": "chat",
+      "url": "https://benchgecko.ai/model/deepseek-v3-2-tee"
+    },
+    {
       "id": "deepseek/deepseek-v3.2-exp",
       "name": "DeepSeek V3.2 Exp",
       "provider": "DeepSeek",
@@ -2339,11 +2372,11 @@
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
       "name": "DeepSeek V4.1 Flash 1017 (tee)",
       "provider": "DeepSeek",
-      "input_per_million": 0.21,
-      "output_per_million": 1.1,
-      "seller": "Confidential AI",
+      "input_per_million": 0.3,
+      "output_per_million": 1.2,
+      "seller": "Near AI",
       "context_window": 1048576,
-      "max_output": 65536,
+      "max_output": 943718,
       "is_free": false,
       "modalities": [
         "text",
@@ -2360,7 +2393,7 @@
       "output_per_million": 1.2,
       "seller": "DeepSeek",
       "context_window": 1048576,
-      "max_output": 943718,
+      "max_output": 393216,
       "is_free": false,
       "modalities": [
         "text",
@@ -2373,8 +2406,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "DeepSeek",
-      "input_per_million": 0.027,
-      "output_per_million": 0.159,
+      "input_per_million": 0.021,
+      "output_per_million": 0.123,
       "seller": "Morph",
       "context_window": 1048576,
       "max_output": 943718,
@@ -3146,7 +3179,7 @@
       "output_per_million": 0.16,
       "seller": "DeepInfra",
       "context_window": 131072,
-      "max_output": 16384,
+      "max_output": 117964,
       "is_free": false,
       "modalities": [
         "text",
@@ -3270,7 +3303,7 @@
       "output_per_million": 0.296,
       "seller": "Cohere",
       "context_window": 262144,
-      "max_output": 235929,
+      "max_output": 65536,
       "is_free": false,
       "modalities": [
         "image",
@@ -3973,7 +4006,7 @@
       "output_per_million": 1.2,
       "seller": "DeepInfra",
       "context_window": 1048576,
-      "max_output": 943718,
+      "max_output": 65536,
       "is_free": false,
       "modalities": [
         "text",
@@ -3982,6 +4015,24 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/muse-glimmer-1-5"
+    },
+    {
+      "id": "meta/muse-glimmer-1.5:tee",
+      "name": "Muse Glimmer 1.5 (TEE)",
+      "provider": "Meta",
+      "input_per_million": 0.3,
+      "output_per_million": 1.2,
+      "seller": "Chutes",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "is_free": false,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "type": "chat",
+      "url": "https://benchgecko.ai/model/muse-glimmer-1-5-tee"
     },
     {
       "id": "meta/muse-glimmer-30b",
@@ -4082,7 +4133,7 @@
       "output_per_million": 4.25,
       "seller": "BaseTen",
       "context_window": 1048576,
-      "max_output": 262144,
+      "max_output": 943718,
       "is_free": false,
       "modalities": [
         "text",
@@ -4524,6 +4575,22 @@
       "url": "https://benchgecko.ai/model/mistral-nemo"
     },
     {
+      "id": "mistralai/mistral-nemo:tee",
+      "name": "Mistral Nemo (TEE)",
+      "provider": "Mistral AI",
+      "input_per_million": 0.03,
+      "output_per_million": 0.03,
+      "seller": "Chutes",
+      "context_window": 131072,
+      "max_output": 65536,
+      "is_free": false,
+      "modalities": [
+        "text"
+      ],
+      "type": "chat",
+      "url": "https://benchgecko.ai/model/mistral-nemo-tee"
+    },
+    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral Small 3",
       "provider": "Mistral AI",
@@ -4728,22 +4795,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/kimi-k3-batch"
-    },
-    {
-      "id": "moonshotai/kimi-k3:tee",
-      "name": "Kimi K3 (TEE)",
-      "provider": "Moonshot AI",
-      "input_per_million": 2.3,
-      "output_per_million": 12,
-      "seller": "Chutes",
-      "context_window": 1048576,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/kimi-k3-tee"
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
@@ -6691,6 +6742,22 @@
       "url": "https://benchgecko.ai/model/gpt-oss-120b-batch"
     },
     {
+      "id": "openai/gpt-oss-120b:tee",
+      "name": "gpt-oss-120b (TEE)",
+      "provider": "OpenAI",
+      "input_per_million": 0.12,
+      "output_per_million": 0.5,
+      "seller": "Chutes",
+      "context_window": 131072,
+      "max_output": 65536,
+      "is_free": false,
+      "modalities": [
+        "text"
+      ],
+      "type": "chat",
+      "url": "https://benchgecko.ai/model/gpt-oss-120b-tee"
+    },
+    {
       "id": "openai/gpt-oss-20b",
       "name": "gpt-oss-20b",
       "provider": "OpenAI",
@@ -7531,9 +7598,9 @@
       "id": "tencent/hy4.1-flash:tee",
       "name": "Hy4.1 flash (TEE)",
       "provider": "Tencent",
-      "input_per_million": 0.15,
-      "output_per_million": 0.6,
-      "seller": null,
+      "input_per_million": 0.6,
+      "output_per_million": 2.4,
+      "seller": "Chutes",
       "context_window": 1048576,
       "max_output": 65536,
       "is_free": false,
@@ -8120,7 +8187,7 @@
       "output_per_million": 3.036,
       "seller": "StreamLake",
       "context_window": 204800,
-      "max_output": 128000,
+      "max_output": 65535,
       "is_free": false,
       "modalities": [
         "text"
@@ -8132,8 +8199,8 @@
       "id": "z-ai/glm-5.1:tee",
       "name": "GLM 5.1 (TEE)",
       "provider": "Z.ai",
-      "input_per_million": 1.25,
-      "output_per_million": 4,
+      "input_per_million": 1.95,
+      "output_per_million": 6.2,
       "seller": "Chutes",
       "context_window": 202752,
       "max_output": 65535,
