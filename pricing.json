@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "source": "BenchGecko",
-  "models_count": 485,
+  "models_count": 445,
   "url": "https://benchgecko.ai/pricing",
   "models": [
     {
@@ -964,8 +964,8 @@
       "id": "qwen/qwen4-max",
       "name": "Qwen4-Max",
       "provider": "Alibaba Qwen",
-      "input_per_million": 1.425,
-      "output_per_million": 4.275,
+      "input_per_million": 1.5,
+      "output_per_million": 4.5,
       "seller": "Alibaba",
       "context_window": 1000000,
       "max_output": 131072,
@@ -998,8 +998,8 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "provider": "Amazon",
-      "input_per_million": 0.485,
-      "output_per_million": 1.466,
+      "input_per_million": 0.5,
+      "output_per_million": 1.337,
       "seller": "Morph",
       "context_window": 1048576,
       "max_output": 131072,
@@ -1094,38 +1094,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/nova-pro-v1"
-    },
-    {
-      "id": "anthropic/claude-haiku-latest",
-      "name": "Anthropic Claude Haiku Latest",
-      "provider": "Anthropic",
-      "input_per_million": 1,
-      "output_per_million": 5,
-      "seller": null,
-      "context_window": 200000,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/claude-haiku-latest"
-    },
-    {
-      "id": "anthropic/claude-sonnet-latest",
-      "name": "Anthropic Claude Sonnet Latest",
-      "provider": "Anthropic",
-      "input_per_million": 3,
-      "output_per_million": 15,
-      "seller": null,
-      "context_window": 1000000,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/claude-sonnet-latest"
     },
     {
       "id": "anthropic/claude-fable-5",
@@ -1236,22 +1204,6 @@
       "url": "https://benchgecko.ai/model/claude-fable-5-2-batch"
     },
     {
-      "id": "anthropic/claude-fable-latest",
-      "name": "Claude Fable Latest",
-      "provider": "Anthropic",
-      "input_per_million": 10,
-      "output_per_million": 50,
-      "seller": null,
-      "context_window": 1000000,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/claude-fable-latest"
-    },
-    {
       "id": "anthropic/claude-haiku-4.5",
       "name": "Claude Haiku 4.5",
       "provider": "Anthropic",
@@ -1324,60 +1276,6 @@
       "url": "https://benchgecko.ai/model/claude-haiku-5-5-batch"
     },
     {
-      "id": "anthropic/claude-mythos-5",
-      "name": "Claude Mythos 5",
-      "provider": "Anthropic",
-      "input_per_million": 10,
-      "output_per_million": 50,
-      "seller": null,
-      "context_window": 1000000,
-      "max_output": 128000,
-      "is_free": false,
-      "modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/claude-mythos-5"
-    },
-    {
-      "id": "anthropic/claude-mythos-5.1",
-      "name": "Claude Mythos 5.1",
-      "provider": "Anthropic",
-      "input_per_million": 10,
-      "output_per_million": 50,
-      "seller": null,
-      "context_window": 1000000,
-      "max_output": 128000,
-      "is_free": false,
-      "modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/claude-mythos-5-1"
-    },
-    {
-      "id": "anthropic/claude-mythos-5.2",
-      "name": "Claude Mythos 5.2",
-      "provider": "Anthropic",
-      "input_per_million": 8,
-      "output_per_million": 40,
-      "seller": null,
-      "context_window": 1000000,
-      "max_output": 128000,
-      "is_free": false,
-      "modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/claude-mythos-5-2"
-    },
-    {
       "id": "anthropic/claude-opus-4.1",
       "name": "Claude Opus 4.1",
       "provider": "Anthropic",
@@ -1394,24 +1292,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/claude-opus-4-1"
-    },
-    {
-      "id": "anthropic/claude-opus-4.1:batch",
-      "name": "Claude Opus 4.1 (batch)",
-      "provider": "Anthropic",
-      "input_per_million": 7.5,
-      "output_per_million": 37.5,
-      "seller": null,
-      "context_window": 200000,
-      "max_output": 32000,
-      "is_free": false,
-      "modalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/claude-opus-4-1-batch"
     },
     {
       "id": "anthropic/claude-opus-4.5",
@@ -1522,22 +1402,6 @@
       "url": "https://benchgecko.ai/model/claude-opus-4-7-batch"
     },
     {
-      "id": "anthropic/claude-opus-4-7-fast",
-      "name": "Claude Opus 4.7 (Fast)",
-      "provider": "Anthropic",
-      "input_per_million": 30,
-      "output_per_million": 150,
-      "seller": null,
-      "context_window": 1000000,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/claude-opus-4-7-fast"
-    },
-    {
       "id": "anthropic/claude-opus-4.8",
       "name": "Claude Opus 4.8",
       "provider": "Anthropic",
@@ -1572,22 +1436,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/claude-opus-4-8-batch"
-    },
-    {
-      "id": "anthropic/claude-opus-4-8-fast",
-      "name": "Claude Opus 4.8 (Fast)",
-      "provider": "Anthropic",
-      "input_per_million": 10,
-      "output_per_million": 50,
-      "seller": null,
-      "context_window": 1000000,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/claude-opus-4-8-fast"
     },
     {
       "id": "anthropic/claude-opus-5",
@@ -1696,22 +1544,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/claude-opus-5-6-batch"
-    },
-    {
-      "id": "anthropic/claude-opus-latest",
-      "name": "Claude Opus Latest",
-      "provider": "Anthropic",
-      "input_per_million": 5,
-      "output_per_million": 25,
-      "seller": null,
-      "context_window": 1000000,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/claude-opus-latest"
     },
     {
       "id": "anthropic/claude-sonnet-4.5",
@@ -1982,8 +1814,8 @@
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
       "name": "Venice Uncensored",
       "provider": "Cognitive Computations",
-      "input_per_million": 0.1,
-      "output_per_million": 0.45,
+      "input_per_million": 0.2,
+      "output_per_million": 0.9,
       "seller": "Venice",
       "context_window": 128000,
       "max_output": 8192,
@@ -2393,7 +2225,7 @@
       "output_per_million": 1.2,
       "seller": "DeepSeek",
       "context_window": 1048576,
-      "max_output": 393216,
+      "max_output": 943718,
       "is_free": false,
       "modalities": [
         "text",
@@ -2406,8 +2238,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "DeepSeek",
-      "input_per_million": 0.021,
-      "output_per_million": 0.123,
+      "input_per_million": 0.023,
+      "output_per_million": 0.135,
       "seller": "Morph",
       "context_window": 1048576,
       "max_output": 943718,
@@ -2472,38 +2304,6 @@
       "url": "https://benchgecko.ai/model/ember-1"
     },
     {
-      "id": "google/gemini-flash-latest",
-      "name": "Google Gemini Flash Latest",
-      "provider": "Google",
-      "input_per_million": 1.5,
-      "output_per_million": 9,
-      "seller": null,
-      "context_window": 1048576,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/gemini-flash-latest"
-    },
-    {
-      "id": "google/gemini-pro-latest",
-      "name": "Google Gemini Pro Latest",
-      "provider": "Google",
-      "input_per_million": 2,
-      "output_per_million": 12,
-      "seller": null,
-      "context_window": 1048576,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/gemini-pro-latest"
-    },
-    {
       "id": "google/gemini-2.5-flash-lite",
       "name": "Gemini 2.5 Flash Lite",
       "provider": "Google DeepMind",
@@ -2522,25 +2322,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/gemini-2-5-flash-lite"
-    },
-    {
-      "id": "google/gemini-2.5-pro-preview",
-      "name": "Gemini 2.5 Pro Preview 06-05",
-      "provider": "Google DeepMind",
-      "input_per_million": 1.25,
-      "output_per_million": 10,
-      "seller": null,
-      "context_window": 1048576,
-      "max_output": 65536,
-      "is_free": false,
-      "modalities": [
-        "file",
-        "image",
-        "text",
-        "audio"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/gemini-2-5-pro-preview"
     },
     {
       "id": "google/gemini-3-flash-preview",
@@ -2621,26 +2402,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/gemini-3-1-flash-lite-batch"
-    },
-    {
-      "id": "google/gemini-3.1-flash-lite-preview",
-      "name": "Gemini 3.1 Flash Lite Preview",
-      "provider": "Google DeepMind",
-      "input_per_million": 0.25,
-      "output_per_million": 1.5,
-      "seller": "Google AI Studio",
-      "context_window": 1048576,
-      "max_output": 65536,
-      "is_free": false,
-      "modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/gemini-3-1-flash-lite-preview"
     },
     {
       "id": "google/gemini-3.1-pro-preview",
@@ -3331,23 +3092,6 @@
       "url": "https://benchgecko.ai/model/gemini-2-5-flash-image"
     },
     {
-      "id": "google/gemini-3.1-flash-image-preview",
-      "name": "Google Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-      "provider": "Google DeepMind",
-      "input_per_million": 0.5,
-      "output_per_million": 3,
-      "seller": "Google AI Studio",
-      "context_window": 65536,
-      "max_output": 58982,
-      "is_free": false,
-      "modalities": [
-        "image",
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/gemini-3-1-flash-image-preview"
-    },
-    {
       "id": "google/gemini-3.1-flash-image",
       "name": "Google Nano Banana 2 (Gemini 3.1 Flash Image)",
       "provider": "Google DeepMind",
@@ -3467,23 +3211,6 @@
       "url": "https://benchgecko.ai/model/gemini-nano-banana-3-batch"
     },
     {
-      "id": "google/gemini-3-pro-image-preview",
-      "name": "Google Nano Banana Pro (Gemini 3 Pro Image Preview)",
-      "provider": "Google DeepMind",
-      "input_per_million": 2,
-      "output_per_million": 12,
-      "seller": "Google AI Studio",
-      "context_window": 65536,
-      "max_output": 32768,
-      "is_free": false,
-      "modalities": [
-        "image",
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/gemini-3-pro-image-preview"
-    },
-    {
       "id": "google/gemini-3-pro-image",
       "name": "Google Nano Banana Pro (Gemini 3 Pro Image)",
       "provider": "Google DeepMind",
@@ -3501,57 +3228,6 @@
       "url": "https://benchgecko.ai/model/gemini-3-pro-image"
     },
     {
-      "id": "google/lyria-3-clip-preview",
-      "name": "Lyria 3 Clip Preview",
-      "provider": "Google DeepMind",
-      "input_per_million": 0,
-      "output_per_million": 0,
-      "seller": "Google AI Studio",
-      "context_window": 1048576,
-      "max_output": 65536,
-      "is_free": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/lyria-3-clip-preview"
-    },
-    {
-      "id": "google/lyria-3-pro-preview",
-      "name": "Lyria 3 Pro Preview",
-      "provider": "Google DeepMind",
-      "input_per_million": 0,
-      "output_per_million": 0,
-      "seller": "Google AI Studio",
-      "context_window": 1048576,
-      "max_output": 65536,
-      "is_free": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/lyria-3-pro-preview"
-    },
-    {
-      "id": "google/lyria-4",
-      "name": "Lyria 4",
-      "provider": "Google DeepMind",
-      "input_per_million": 0,
-      "output_per_million": 0,
-      "seller": "Google AI Studio",
-      "context_window": 1048576,
-      "max_output": 65536,
-      "is_free": true,
-      "modalities": [
-        "text",
-        "audio"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/lyria-4"
-    },
-    {
       "id": "gryphe/mythomax-l2-13b",
       "name": "MythoMax 13B",
       "provider": "Gryphe",
@@ -3566,22 +3242,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/mythomax-l2-13b"
-    },
-    {
-      "id": "humans-and/ampersand-v0-1",
-      "name": "Ampersand v0.1",
-      "provider": "humans&",
-      "input_per_million": 1,
-      "output_per_million": 5.2,
-      "seller": null,
-      "context_window": 1048576,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/ampersand-v0-1"
     },
     {
       "id": "ibm-granite/granite-4.2-8b",
@@ -3634,43 +3294,11 @@
       "url": "https://benchgecko.ai/model/ling-3-2-flash"
     },
     {
-      "id": "inclusionai/ling-2-6-1t",
-      "name": "Ling-2.6-1T",
-      "provider": "inclusionAI",
-      "input_per_million": 0.075,
-      "output_per_million": 0.625,
-      "seller": null,
-      "context_window": 262144,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/ling-2-6-1t"
-    },
-    {
-      "id": "inclusionai/ling-2-6-flash",
-      "name": "Ling-2.6-flash",
-      "provider": "inclusionAI",
-      "input_per_million": 0.01,
-      "output_per_million": 0.03,
-      "seller": null,
-      "context_window": 262144,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/ling-2-6-flash"
-    },
-    {
       "id": "inclusionai/ling-3.1-flash",
       "name": "Ling-3.1-flash",
       "provider": "inclusionAI",
-      "input_per_million": 0.075,
-      "output_per_million": 0.225,
+      "input_per_million": 0.4,
+      "output_per_million": 1.2,
       "seller": "Ant Digital",
       "context_window": 1048576,
       "max_output": 262144,
@@ -3697,22 +3325,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/lingsante-3-1-air-vl"
-    },
-    {
-      "id": "inclusionai/ring-2-6-1t",
-      "name": "Ring-2.6-1T",
-      "provider": "inclusionAI",
-      "input_per_million": 0.075,
-      "output_per_million": 0.625,
-      "seller": null,
-      "context_window": 262144,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/ring-2-6-1t"
     },
     {
       "id": "inference-net/schematron-v2-small",
@@ -3826,22 +3438,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/juice-1"
-    },
-    {
-      "id": "meituan/longcat-2-5",
-      "name": "LongCat 2.5",
-      "provider": "Meituan",
-      "input_per_million": 0.3,
-      "output_per_million": 1.2,
-      "seller": null,
-      "context_window": 1048576,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/longcat-2-5"
     },
     {
       "id": "meta-llama/llama-3.1-70b-instruct",
@@ -4006,7 +3602,7 @@
       "output_per_million": 1.2,
       "seller": "DeepInfra",
       "context_window": 1048576,
-      "max_output": 65536,
+      "max_output": 943718,
       "is_free": false,
       "modalities": [
         "text",
@@ -4166,38 +3762,6 @@
       "url": "https://benchgecko.ai/model/muse-wonder-1-0"
     },
     {
-      "id": "microsoft/mai-code-2",
-      "name": "MAI Code 2",
-      "provider": "Microsoft",
-      "input_per_million": 1,
-      "output_per_million": 5,
-      "seller": null,
-      "context_window": 1050000,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/mai-code-2"
-    },
-    {
-      "id": "microsoft/mai-code-2-flash",
-      "name": "MAI Code 2 Flash",
-      "provider": "Microsoft",
-      "input_per_million": 0.1,
-      "output_per_million": 0.5,
-      "seller": null,
-      "context_window": 1050000,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/mai-code-2-flash"
-    },
-    {
       "id": "microsoft/phi-4",
       "name": "Phi 4",
       "provider": "Microsoft",
@@ -4212,22 +3776,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/phi-4"
-    },
-    {
-      "id": "microsoft/phi-4-mini-instruct",
-      "name": "Phi 4 Mini Instruct",
-      "provider": "Microsoft",
-      "input_per_million": 0.08,
-      "output_per_million": 0.35,
-      "seller": null,
-      "context_window": 131072,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/phi-4-mini-instruct"
     },
     {
       "id": "minimax/minimax-m2.5",
@@ -4439,8 +3987,8 @@
       "id": "mistralai/mistral-5-flash",
       "name": "Mistral 5 Flash",
       "provider": "Mistral AI",
-      "input_per_million": 0.105,
-      "output_per_million": 0.3,
+      "input_per_million": 0.21,
+      "output_per_million": 0.6,
       "seller": "Mistral",
       "context_window": 1048576,
       "max_output": 262144,
@@ -4456,8 +4004,8 @@
       "id": "mistralai/mistral-5-nano",
       "name": "Mistral 5 Nano",
       "provider": "Mistral AI",
-      "input_per_million": 0.0525,
-      "output_per_million": 0.15,
+      "input_per_million": 0.105,
+      "output_per_million": 0.3,
       "seller": "Mistral",
       "context_window": 1048576,
       "max_output": 262144,
@@ -4869,22 +4417,6 @@
       "url": "https://benchgecko.ai/model/kimi-k3-2-flash"
     },
     {
-      "id": "moonshotai/kimi-latest",
-      "name": "MoonshotAI Kimi Latest",
-      "provider": "Moonshot AI",
-      "input_per_million": 0.66,
-      "output_per_million": 3.41,
-      "seller": null,
-      "context_window": 262144,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/kimi-latest"
-    },
-    {
       "id": "morph/morph-v3-fast",
       "name": "Morph V3 Fast",
       "provider": "Morph",
@@ -4964,38 +4496,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/nex-ic"
-    },
-    {
-      "id": "nex-agi/nex-n2-pro",
-      "name": "Nex-N2-Pro",
-      "provider": "Nex AGI",
-      "input_per_million": 0.5,
-      "output_per_million": 2.5,
-      "seller": null,
-      "context_window": 262144,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/nex-n2-pro"
-    },
-    {
-      "id": "nex-agi/nex-n2-pro-free",
-      "name": "Nex-N2-Pro (free)",
-      "provider": "Nex AGI",
-      "input_per_million": 0,
-      "output_per_million": 0,
-      "seller": null,
-      "context_window": 262144,
-      "max_output": null,
-      "is_free": true,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/nex-n2-pro-free"
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -5596,24 +5096,6 @@
       "url": "https://benchgecko.ai/model/gpt-5-2-batch"
     },
     {
-      "id": "openai/gpt-5.2-chat",
-      "name": "GPT-5.2 Chat",
-      "provider": "OpenAI",
-      "input_per_million": 1.75,
-      "output_per_million": 14,
-      "seller": null,
-      "context_window": 128000,
-      "max_output": 32000,
-      "is_free": false,
-      "modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/gpt-5-2-chat"
-    },
-    {
       "id": "openai/gpt-5.2-pro",
       "name": "GPT-5.2 Pro",
       "provider": "OpenAI",
@@ -5917,23 +5399,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/gpt-5-5-pro-batch"
-    },
-    {
-      "id": "openai/gpt-5.6-cyber",
-      "name": "GPT-5.6 Cyber",
-      "provider": "OpenAI",
-      "input_per_million": 12.5,
-      "output_per_million": 75,
-      "seller": null,
-      "context_window": 400000,
-      "max_output": 128000,
-      "is_free": false,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/gpt-5-6-cyber"
     },
     {
       "id": "openai/gpt-5.6-luna",
@@ -6584,22 +6049,6 @@
       "url": "https://benchgecko.ai/model/gpt-6-2-astra-pro-batch"
     },
     {
-      "id": "openai/gpt-6.2-cyber",
-      "name": "GPT-6.2 Cyber",
-      "provider": "OpenAI",
-      "input_per_million": 40,
-      "output_per_million": 200,
-      "seller": null,
-      "context_window": 1050000,
-      "max_output": 128000,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/gpt-6-2-cyber"
-    },
-    {
       "id": "openai/gpt-6.2-sol",
       "name": "GPT-6.2 Sol",
       "provider": "OpenAI",
@@ -6806,38 +6255,6 @@
       "url": "https://benchgecko.ai/model/gpt-oss-safeguard-20b"
     },
     {
-      "id": "openai/gpt-latest",
-      "name": "OpenAI GPT Latest",
-      "provider": "OpenAI",
-      "input_per_million": 5,
-      "output_per_million": 30,
-      "seller": null,
-      "context_window": 1050000,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/gpt-latest"
-    },
-    {
-      "id": "openai/gpt-mini-latest",
-      "name": "OpenAI GPT Mini Latest",
-      "provider": "OpenAI",
-      "input_per_million": 0.75,
-      "output_per_million": 4.5,
-      "seller": null,
-      "context_window": 400000,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/gpt-mini-latest"
-    },
-    {
       "id": "openrouter/free",
       "name": "Free Models Router",
       "provider": "OpenRouter",
@@ -6853,22 +6270,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/free"
-    },
-    {
-      "id": "paper-instruments/ultramarine-1-flash",
-      "name": "Ultramarine 1 Flash",
-      "provider": "Paper Instruments",
-      "input_per_million": 0.15,
-      "output_per_million": 0.5,
-      "seller": null,
-      "context_window": 0,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/ultramarine-1-flash"
     },
     {
       "id": "particle-ai/particle-1",
@@ -7024,70 +6425,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/sonar-reasoning-pro"
-    },
-    {
-      "id": "poolside/laguna-m-1",
-      "name": "Laguna M.1",
-      "provider": "Poolside",
-      "input_per_million": 0.2,
-      "output_per_million": 0.4,
-      "seller": null,
-      "context_window": 262144,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/laguna-m-1"
-    },
-    {
-      "id": "poolside/laguna-m-1-free",
-      "name": "Laguna M.1 (free)",
-      "provider": "Poolside",
-      "input_per_million": 0,
-      "output_per_million": 0,
-      "seller": null,
-      "context_window": 262144,
-      "max_output": null,
-      "is_free": true,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/laguna-m-1-free"
-    },
-    {
-      "id": "poolside/laguna-xs-2",
-      "name": "Laguna XS.2",
-      "provider": "Poolside",
-      "input_per_million": 0.1,
-      "output_per_million": 0.2,
-      "seller": null,
-      "context_window": 262144,
-      "max_output": null,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/laguna-xs-2"
-    },
-    {
-      "id": "poolside/laguna-xs-2-free",
-      "name": "Laguna XS.2 (free)",
-      "provider": "Poolside",
-      "input_per_million": 0,
-      "output_per_million": 0,
-      "seller": null,
-      "context_window": 262144,
-      "max_output": null,
-      "is_free": true,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/laguna-xs-2-free"
     },
     {
       "id": "prime-intellect/intellect-4",
