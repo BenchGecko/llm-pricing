@@ -2,7 +2,7 @@
 
 **What every AI model costs, in one JSON file. Updated every day.**
 
-![Last Updated](https://img.shields.io/badge/last_updated-2026--12--28-brightgreen)
+![Last Updated](https://img.shields.io/badge/last_updated-2026--12--29-brightgreen)
 ![Models](https://img.shields.io/badge/models-445-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -19,13 +19,13 @@ One price per model, and the file says who charges it: the maker of the model wh
 | [GPT-5.5 Pro](https://benchgecko.ai/model/gpt-5-5-pro) | OpenAI | $30.00 | $180.00 | OpenAI | 1.1M |
 | [Gemini 4 Neon](https://benchgecko.ai/model/gemini-4-neon) | Google DeepMind | $3.00 | $15.00 | Google AI Studio | 1M |
 | [GPT-6 Astra](https://benchgecko.ai/model/gpt-6-astra) | OpenAI | $10.00 | $50.00 | OpenAI | 1.1M |
-| [Claude Sonnet 5.6](https://benchgecko.ai/model/claude-sonnet-5-6) | Anthropic | $2.00 | $10.00 | Anthropic | 1M |
 | [Gemini 4 Carbon](https://benchgecko.ai/model/gemini-4-carbon) | Google DeepMind | $4.00 | $20.00 | Google AI Studio | 1M |
+| [Claude Sonnet 5.6](https://benchgecko.ai/model/claude-sonnet-5-6) | Anthropic | $2.00 | $10.00 | Anthropic | 1M |
 | [Gemini Helium](https://benchgecko.ai/model/gemini-helium) | Google DeepMind | $1.50 | $7.50 | Google AI Studio | 1M |
 | [GPT-6.2 Astra](https://benchgecko.ai/model/gpt-6-2-astra) | OpenAI | $8.00 | $40.00 | OpenAI | 1.1M |
 | [Claude Opus 5.5](https://benchgecko.ai/model/claude-opus-5-5) | Anthropic | $4.00 | $20.00 | Anthropic | 1M |
-| [Claude Opus 5](https://benchgecko.ai/model/claude-opus-5) | Anthropic | $5.00 | $25.00 | Anthropic | 1M |
 | [GPT-5.6 Sol Pro](https://benchgecko.ai/model/gpt-5-6-sol-pro) | OpenAI | $5.00 | $30.00 | OpenAI | 1.1M |
+| [Claude Opus 5](https://benchgecko.ai/model/claude-opus-5) | Anthropic | $5.00 | $25.00 | Anthropic | 1M |
 | [GPT-6.1 Sol](https://benchgecko.ai/model/gpt-6-1-sol) | OpenAI | $2.00 | $10.00 | OpenAI | 1.1M |
 | [GPT-6.2 Sol](https://benchgecko.ai/model/gpt-6-2-sol) | OpenAI | $2.00 | $10.00 | OpenAI | 1.1M |
 | [Claude Fable 5.1](https://benchgecko.ai/model/claude-fable-5-1) | Anthropic | $10.00 | $50.00 | Anthropic | 1M |
