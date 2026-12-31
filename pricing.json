@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "source": "BenchGecko",
-  "models_count": 445,
+  "models_count": 442,
   "url": "https://benchgecko.ai/pricing",
   "models": [
     {
@@ -783,8 +783,8 @@
       "id": "qwen/qwen3.8-27b:batch",
       "name": "Qwen3.8 27B (batch)",
       "provider": "Alibaba Qwen",
-      "input_per_million": 0.16,
-      "output_per_million": 2,
+      "input_per_million": 0.12,
+      "output_per_million": 1.5,
       "seller": "DeepInfra",
       "context_window": 262144,
       "max_output": 235929,
@@ -998,8 +998,8 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "provider": "Amazon",
-      "input_per_million": 0.467,
-      "output_per_million": 1.366,
+      "input_per_million": 0.5,
+      "output_per_million": 1.498,
       "seller": "Morph",
       "context_window": 1048576,
       "max_output": 131072,
@@ -2108,7 +2108,7 @@
       "output_per_million": 1.7,
       "seller": "SiliconFlow",
       "context_window": 1048576,
-      "max_output": 393216,
+      "max_output": 943718,
       "is_free": false,
       "modalities": [
         "text"
@@ -2238,8 +2238,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "DeepSeek",
-      "input_per_million": 0.06,
-      "output_per_million": 0.135,
+      "input_per_million": 0.08,
+      "output_per_million": 0.04,
       "seller": "Morph",
       "context_window": 1048576,
       "max_output": 384000,
@@ -3762,22 +3762,6 @@
       "url": "https://benchgecko.ai/model/muse-wonder-1-0"
     },
     {
-      "id": "microsoft/phi-4",
-      "name": "Phi 4",
-      "provider": "Microsoft",
-      "input_per_million": 0.07,
-      "output_per_million": 0.14,
-      "seller": "DeepInfra",
-      "context_window": 16384,
-      "max_output": 14745,
-      "is_free": false,
-      "modalities": [
-        "text"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/phi-4"
-    },
-    {
       "id": "minimax/minimax-m2.5",
       "name": "MiniMax M2.5",
       "provider": "MiniMax",
@@ -3880,40 +3864,6 @@
       ],
       "type": "chat",
       "url": "https://benchgecko.ai/model/minimax-m4"
-    },
-    {
-      "id": "mistralai/codestral-2508",
-      "name": "Codestral 2508",
-      "provider": "Mistral AI",
-      "input_per_million": 0.3,
-      "output_per_million": 0.9,
-      "seller": "Mistral",
-      "context_window": 256000,
-      "max_output": 204800,
-      "is_free": false,
-      "modalities": [
-        "text",
-        "file"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/codestral-2508"
-    },
-    {
-      "id": "mistralai/codestral-2508:batch",
-      "name": "Codestral 2508 (batch)",
-      "provider": "Mistral AI",
-      "input_per_million": 0.15,
-      "output_per_million": 0.45,
-      "seller": "Mistral",
-      "context_window": 256000,
-      "max_output": 204800,
-      "is_free": false,
-      "modalities": [
-        "text",
-        "file"
-      ],
-      "type": "chat",
-      "url": "https://benchgecko.ai/model/codestral-2508-batch"
     },
     {
       "id": "mistralai/ministral-14b-2512",
@@ -6533,7 +6483,7 @@
       "output_per_million": 0.4,
       "seller": "Reflection",
       "context_window": 1048576,
-      "max_output": 131072,
+      "max_output": 943718,
       "is_free": false,
       "modalities": [
         "text"
